@@ -1,205 +1,205 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Практическая работа №1</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header id="header" class="site-header">
-    <div class="container header-inner">
-        <a class="logo-link" href="#top" aria-label="На главную страницу">
-            <img class="logo" src="logo.png" alt="Логотип сайта">
-        </a>
-        <div class="site-name">Практическая работа №1</div>
-        <nav id="menu" class="site-nav">
-            <a href="#top">Ссылки</a>
-            <a href="#table-section">Таблица</a>
-            <a href="#form">Форма</a>
-        </nav>
-    </div>
-</header>
-
-<main id="top" class="container content">
-    <section class="page-section">
-        <h2>Список ссылок</h2>
-
-        <ul>
-            <li><a href="//www.kubsu.ru">1) Абсолютная ссылка на главную сайта kubsu.ru</a></li>
-            <li><a href="https://kubsu.ru">2) Абсолютная ссылка на kubsu.ru (https)</a></li>
-
-            <li>
-                <a href="https://kubsu.ru">
-                    <img class="link-image" src="https://avatars.mds.yandex.net/i?id=e73851f607546eafba9b3a4bf8f69805_l-9153855-images-thumbs&n=13" width="550" height="350" alt="Ссылка-изображение на kubsu.ru">
-                </a>
-            </li>
-
-            <li><a href="/index.php">4) Сокращённая ссылка на внутреннюю страницу</a></li>
-            <li><a href="/">5) Сокращённая ссылка на главную страницу</a></li>
-            <li><a href="#form-section">6) Ссылка на фрагмент текущей страницы</a></li>
-            <li><a href="https://example.com/search?q=html&amp;lang=ru&amp;page=1">7) Ссылка с тремя параметрами</a></li>
-            <li><a href="https://example.com/user?id=12345">8) Ссылка с параметром</a></li>
-            <li><a href="page.html">9) Относительная ссылка на страницу в текущем каталоге</a></li>
-            <li><a href="about/index.html">10) Относительная ссылка на</a></li>
-            <li><a href="../parent.html">11) Относительная ссылка на уровень выше</a></li>
-            <li><a href="../../grandparent.html">12) Относительная ссылка на два уровня выше</a></li>
-
-            <li>
-                <p>13) Контекстная ссылка: узнайте больше о <a href="https://kubsu.ru/education">образовании в КубГУ</a>.</p>
-            </li>
-
-            <li><a href="https://developer.mozilla.org/ru/docs/Web/HTML/Element/a#attributes">14) Ссылка на фрагмент страницы</a></li>
-
-            <li>
-                <img class="map-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmOm--1aVCifxKbVBSrqzlV24T4bURpUlbUZw6yt5V0A&amp;s=10" alt="Image map" usemap="#example-map">
-                <map name="example-map">
-                    <area shape="rect" coords="0,0,150,150" href="https://kubsu.ru" alt="Прямоугольник на kubsu.ru">
-                    <area shape="circle" coords="225,75,50" href="https://example.com" alt="Круг на example.com">
+    <head>
+        <meta charset="UTF-8">
+        <title> Задание №2 </title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header id="header">
+             
+            <div class="header-in"> 
+                <nav class="menu">
+                <ul>
+                    <li><a href="#links"> Список ссылок </a></li>
+                    <li><a href="#table_link"> Таблица </a></li>
+                    <li><a href="#form_link"> Форма </a></li>
+                </ul>
+                </nav>
+                <img src="https://gelendzhik.academica.ru/images/colleges/539/1690978231_64ca47b73389b.webp" alt="Логотип КубГУ" class="logo">
+                <span class="namesite"> Навигатор КубГУ </span>
+            </div>
+        </header>
+        <div class="content">
+            <h1 id="links"> Список ссылок </h1>
+            <ul> 
+                <li> <a href="http://www.kubsu.ru/"> Гиперссылка на сайт Кубанского государственного университета </a> </li>
+                <li> <a href="https://www.kubsu.ru/"> Ссылка на сайт Кубанского государственного университета </a> </li>
+                <li> <a href="https://www.kubsu.ru/"> <img src="https://i.vuzopedia.ru/storage/app/resources/resize/1376_500_0_0_crop/img_887f94e7499c255d1764b69a6fb591d8.jpg" alt="КубГУ" width = "500"> </a> </li>
+                <li> <a href="/news.html"> Сокращенная ссылка на внутреннюю страницу </a> </li>
+                <li> <a href="/"> Сокращенная ссылка на главную страницу </a> </li>
+                <li> <a href="#check"> Ссылка на фрагмент страницы </a> </li>
+                <li> <a href="?sort=date&category=new&page=2"> Ссылка с тремя параметрами URL </a> </li>
+                <li> <a href="?id=15"> Ссылка с параметром id в URL </a> </li>
+                <li> <a href="./index.html"> Относительная ссылка на страницу в текущем каталоге </a> </li>
+                <li> <a href="about/index.html"> Относительная ссылка на страницу в каталоге about </a> </li>
+                <li> <a href="../index.html"> Относительная ссылка на страницу в каталоге уровнем выше текущего </a> </li>
+                <li> <a href="../../index.html"> Относительная ссылка на страницу в каталоге двумя уровнями выше </a> </li>
+                <li> <p> Я обучаюсь на втором курсе в <a href="https://www.kubsu.ru/"> Кубанском государственном университете </a> на Факультете Компьютерных технологий и прикладной математики </p> </li>
+                <li> <a href="https://ru.wikipedia.org/wiki/Кубанский_государственный_университет#История"> Ссылка на фрагмент страницы стороннего сайта </a> </li>
+                <li> 
+                <img src="https://u-f.ru/sites/default/files/kubanskiy_gosuniversitet.jpg" usemap="#imagemap" alt="Карта с областями" width="400" height="200">
+                <map name="imagemap">
+                <area shape="rect" coords="0,0,200,200" href="https://www.kubsu.ru" alt="КубГУ">
+                <area shape="circle" coords="300,100,60" href="https://www.kubsu.ru/ru/fktipm" alt="ФКТиПМ">
                 </map>
-            </li>
+                </li>
+                <li> <a href=""> Ссылка с пустым href </a> </li>
+                <li> <a> Ссылка без href </a> </li>
+                <li> <a href="https://www.kubsu.ru/" rel="nofollow"> Cсылка, по которой запрещен переход поисковикам </a> </li>
+                <li> <!--noindex--><a href="https://www.kubsu.ru/"> Ссылка, запрещенная для индексации поисковиками </a><!--/noindex--> </li>
+                <li> 
+                    <ol>
+                        <li> 
+                        <a href="http://www.kubsu.ru/" title="КубГУ"> Cайт Кубанского государственного университета </a>
+                        </li>
+                        <li> 
+                        <a href="https://www.kubsu.ru/ru/fktipm" title="ФКТиПМ"> Факультет Компьютерных технологий и прикладной математики </a>
+                        </li>
+                        <li> 
+                        <a href="https://www.kubsu.ru/ru/studlife" title="Студенческая жизнь"> Студенческая жизнь КубГУ </a>
+                        </li>
+                    </ol> 
+                </li>
+                <li> <a href="ftp://user:password@example.com/kubsu.zip"> ссылку на файл на сервере FTP с авторизацией </a> </li>
+            </ul>
 
-            <li><a href="">16) Ссылка с пустым href</a></li>
-            <li><a>17) Ссылка без href (неактивная)</a></li>
-            <li><a href="https://example.com/nofollow" rel="nofollow">18) Ссылка с rel="nofollow" (запрет перехода для ботов)</a></li>
-            <li><a href="noindex-page.html">19) Ссылка на страницу с noindex (запрет индексации)</a></li>
+            <p id="check"> Фрагмент страницы </p>
 
-            <li>
-                <span>20) Нумерованный список ссылок с подписями title:</span>
-                <ol>
-                    <li><a href="https://kubsu.ru" title="Главная страница КубГУ">КубГУ — главная</a></li>
-                    <li><a href="https://kubsu.ru/education" title="Образовательные программы КубГУ">КубГУ — образование</a></li>
-                    <li><a href="https://kubsu.ru/science" title="Наука в КубГУ">КубГУ — наука</a></li>
-                </ol>
-            </li>
-
-            <li><a href="ftp://user:password@ftp.example.com/file.zip">21) FTP-ссылка с авторизацией (user:password@ftp.example.com/file.zip)</a></li>
-        </ul>
-    </section>
-
-    <section id="table-section" class="table-section">
-        <h2>Таблица</h2>
-        <table>
-            <caption>Таблица по практической работе</caption>
-            <thead>
-                <tr>
-                    <th>№</th>
-                    <th>Элемент</th>
-                    <th>Описание</th>
-                    <th>Статус</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td rowspan="2">1</td>
-                    <td>HTML</td>
-                    <td>Структура страницы</td>
-                    <td>Выполнено</td>
-                </tr>
-                <tr>
-                    <td>CSS</td>
-                    <td>Оформление страницы</td>
-                    <td>Выполнено</td>
-                </tr>
-                <tr>
-                    <td>2</td>
-                    <td colspan="2">Гиперссылки и навигация</td>
-                    <td>Выполнено</td>
-                </tr>
-                <tr>
-                    <td>3</td>
-                    <td>Изображение</td>
-                    <td>Изображение с активными областями</td>
-                    <td>Выполнено</td>
-                </tr>
-                <tr>
-                    <td>4</td>
-                    <td>Форма</td>
-                    <td>Поля для ввода данных</td>
-                    <td>Выполнено</td>
-                </tr>
-                <tr>
-                    <td>5</td>
-                    <td>Семантическая разметка</td>
-                    <td>Header, nav, main и footer</td>
-                    <td>Выполнено</td>
-                </tr>
-            </tbody>
+            <table id="table_link" class="table">
+        <tr>
+            <th colspan="4" id="table_head">Строка заголовок</th>
+        </tr>
+        <tr id="second_stroka">
+            <th>Колонка 1</th>
+            <th>Колонка 2</th>
+            <th>Колонка 3</th>
+            <th>Колонка 4</th>
+        </tr>
+        <tr>
+            <td colspan="2">11 + 12</td>
+            <td>Ячейка 13</td>
+            <td rowspan="2">14 + 24</td>
+        </tr>
+        <tr>
+            <td>Ячейка 21</td>
+            <td>Ячейка 22</td>
+            <td>Ячейка 23</td>
+        </tr>
+        <tr>
+            <td>Ячейка 31</td>
+            <td>Ячейка 32</td>
+            <td>Ячейка 33</td>
+            <td>Ячейка 34</td>
+        </tr>
+        <tr>
+            <td>Ячейка 41</td>
+            <td>Ячейка 42</td>
+            <td>Ячейка 43</td>
+            <td>Ячейка 44</td>
+        </tr>
+        <tr>
+            <td>Ячейка 51</td>
+            <td>Ячейка 52</td>
+            <td>Ячейка 53</td>
+            <td>Ячейка 54</td>
+        </tr>
+        <tr>
+            <td>Ячейка 61</td>
+            <td>Ячейка 62</td>
+            <td>Ячейка 63</td>
+            <td>Ячейка 64</td>
+        </tr>
         </table>
-    </section>
 
-    <section id="form-section" class="form-section">
-        <h2 id="form">Форма</h2>
+            <h1 id="form_link"> Форма </h1>
+            <form action="/" method="POST">
 
-        <form action="/submit" method="post">
-            <p>
-                <label for="fullname">ФИО:</label><br>
-                <input type="text" id="fullname" name="fullname" required>
-            </p>
+            <label>
+                ФИО:<br />
+                <input name="field-name-1" type="text" placeholder="Введите ваше ФИО" />
+            </label>
+            <br />
+            <br />
 
-            <p>
-                <label for="phone">Телефон:</label><br>
-                <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__">
-            </p>
+            <label>
+                Телефон:<br />
+                <input name="field-tel" type="tel" placeholder="Введите ваш телефон" />
+            </label>
+            <br />
+            <br />
+        
+            <label>
+                email:<br />
+                <input name="field-email" type="email" placeholder="Введите вашу почту" />
+            </label>
+            <br />
+            <br />
+    
 
-            <p>
-                <label for="email">E-mail:</label><br>
-                <input type="email" id="email" name="email" required>
-            </p>
+            <label>
+                Дата рождения:<br />
+                <input name="field-date"  type="date" />
+            </label>
+            <br />
+            <br />
 
-            <p>
-                <label for="birthdate">Дата рождения:</label><br>
-                <input type="date" id="birthdate" name="birthdate">
-            </p>
 
-            <fieldset>
-                <legend>Пол:</legend>
-                <label><input type="radio" id="male" name="gender" value="male"> Мужской</label>
-                <label><input type="radio" id="female" name="gender" value="female"> Женский</label>
-            </fieldset>
+            Выберите ваш пол:<br />
+            
+            <label><input type="radio" checked="checked"
+                name="radio-group-1" value="Мужской" />
+                Мужской</label>
+            <label><input type="radio"
+                name="radio-group-1" value="Женский" />
+                Женский</label>
+            <br />
+            <br />
 
-            <p>
-                <label for="languages">Любимый язык программирования (можно выбрать несколько):</label><br>
-                <select id="languages" name="languages[]" multiple size="8">
-                    <option value="pascal">Pascal</option>
-                    <option value="c">C</option>
-                    <option value="cpp">C++</option>
-                    <option value="javascript">JavaScript</option>
-                    <option value="php">PHP</option>
-                    <option value="python">Python</option>
-                    <option value="java">Java</option>
-                    <option value="haskell">Haskell</option>
-                    <option value="clojure">Clojure</option>
-                    <option value="prolog">Prolog</option>
-                    <option value="scala">Scala</option>
+
+            <label>
+                Выберите ваш любимый язык программирования: <br />
+                <select name="field-name-4[]"
+                multiple="multiple">
+                <option value="Pascal">Pascal</option>
+                <option value="C">C</option>
+                <option value="C++">C++</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="PHP">PHP</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="Haskel">Haskel</option>
+                <option value="Clojure">Clojure</option>
+                <option value="Prolog">Prolog</option>
+                <option value="Scala">Scala</option>
                 </select>
-            </p>
+            </label>
+            <br />
+            <br />
 
-            <p>
-                <label for="bio">Биография:</label><br>
-                <textarea id="bio" name="bio" rows="7" cols="50"></textarea>
-            </p>
+            <label>
+                Биография:<br />
+                <textarea name="field-name-2"></textarea>
+            </label>
+            <br />
+            <br />
+            
+            <label><input type="checkbox" checked="checked"
+                name="check-1" />
+                С контрактом ознакомлен (а)
+            </label>
+            <br />
+            <br />
 
-            <p>
-                <label>
-                    <input type="checkbox" id="contract" name="contract" value="yes">
-                    С контрактом ознакомлен(а)
-                </label>
-            </p>
-
-            <p>
-                <button type="submit">Сохранить</button>
-            </p>
+            <input type="submit" value="Сохранить" />
         </form>
-    </section>
-</main>
-
-<footer id="footer" class="site-footer">
-    <div class="container footer-inner">
-        <span>(с) Сергей Синица</span>
     </div>
-</footer>
+    
+    <footer id="footer">
+        <div class="footer-in">
+            <p> (c) Станислав Барадулькин </p>
+        </div>
+    </footer>
 
-</body>
+    </body>
 </html>
